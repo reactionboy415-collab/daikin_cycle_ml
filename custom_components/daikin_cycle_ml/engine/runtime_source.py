@@ -99,7 +99,7 @@ TODAY_KEYS: tuple[str, ...] = (
     "Stats: Compressor run today (min)",
     "Stats: Backup heater today (min)",
 )
-TODAY_SLACK_MIN = 5.0  # ESP and Home Assistant clocks / time zone edges
+TODAY_SLACK_MIN = 15.0  # ESP and Home Assistant clocks / time zone edges
 
 
 def native_today_is_daily(attrs: dict[str, Any], minutes_today: float) -> bool:
